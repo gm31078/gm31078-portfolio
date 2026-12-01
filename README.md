@@ -1,1 +1,0 @@
-# gm31078-portfolio
